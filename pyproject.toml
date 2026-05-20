@@ -2,12 +2,38 @@
 name = "session-bridge"
 version = "0.6.0"
 description = "Cross-agent session translator (Claude Code ↔ Codex CLI) — fork of 1va7/opal-bridge"
+readme = "README.md"
 requires-python = ">=3.11"
+keywords = ["claude-code", "codex", "cli", "session", "resume", "agent", "translator", "mcp"]
+authors = [
+    { name = "session-bridge fork contributors" },
+]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Environment :: Console",
+    "Intended Audience :: Developers",
+    "Operating System :: MacOS",
+    "Operating System :: POSIX :: Linux",
+    "Operating System :: Microsoft :: Windows",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Topic :: Software Development",
+    "Topic :: Utilities",
+]
 dependencies = [
     "pydantic>=2.0",
     "typer>=0.9",
     "mcp>=1.0",
 ]
+
+[project.urls]
+Homepage = "https://github.com/lzfxxx/session-bridge"
+Repository = "https://github.com/lzfxxx/session-bridge"
+Issues = "https://github.com/lzfxxx/session-bridge/issues"
+Changelog = "https://github.com/lzfxxx/session-bridge/blob/main/CHANGELOG.md"
+Upstream = "https://github.com/1va7/opal-bridge"
 
 [project.scripts]
 agent-resume = "agent_bridge.cli:app"
