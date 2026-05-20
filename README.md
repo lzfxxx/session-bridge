@@ -1,6 +1,7 @@
-# opal-bridge
+# session-bridge
 
-> Part of [**OPAL**](https://github.com/1va7/opal) (**O**pen **P**ortable **A**ctivity **L**ayer) — the cross-agent CLI session translator subsystem.
+> **Fork of [1va7/opal-bridge](https://github.com/1va7/opal-bridge)** — focused on packaging, distribution, and downstream tooling (CLI ergonomics, future GUI).
+> Upstream is part of [**OPAL**](https://github.com/1va7/opal) (**O**pen **P**ortable **A**ctivity **L**ayer). Attribution and licensing status: see [NOTICE](NOTICE).
 >
 > **main after v0.6.0** — title sync across CC↔Codex twins, Codex picker/search DB title fixes, no duplicate files on rename. See [CHANGELOG.md](CHANGELOG.md) for full version history.
 
@@ -20,11 +21,16 @@
 ## Quick start
 
 ```bash
-# 安装
+# 安装 — 推荐方式（待 PyPI 发布后启用）
+# pipx install session-bridge        # 隔离环境，全局命令
+# uv tool install session-bridge     # 同上，更快
+
+# 安装 — 当前（源码开发模式）
 python3 -m venv .venv && .venv/bin/pip install -e .
 
 # 列出最近的 CC session
 .venv/bin/python -m agent_bridge.cli list -n 10
+# 装好后等价于：agent-resume list -n 10
 
 # 双向翻译 + 一键 smoke 验证
 # CC → Codex：

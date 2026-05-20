@@ -1,7 +1,7 @@
 [project]
-name = "agent-bridge"
+name = "session-bridge"
 version = "0.6.0"
-description = "Cross-agent session translator (Claude Code ↔ Codex CLI)"
+description = "Cross-agent session translator (Claude Code ↔ Codex CLI) — fork of 1va7/opal-bridge"
 requires-python = ">=3.11"
 dependencies = [
     "pydantic>=2.0",

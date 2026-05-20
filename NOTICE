@@ -1,0 +1,24 @@
+session-bridge
+==============
+
+This project is a fork of:
+
+    https://github.com/1va7/opal-bridge
+
+Original work copyright (c) the upstream authors, all rights reserved.
+Upstream has not (yet) declared an open-source license. The original code
+in this fork therefore remains under upstream's "all rights reserved"
+default. Modifications introduced in this fork are © the fork contributors
+and will receive a license declaration once upstream's licensing is
+clarified.
+
+If you are the upstream author and would like to discuss licensing
+(MIT / Apache-2.0 / other), please open an issue at
+https://github.com/lzfxxx/session-bridge or contact the fork maintainer
+via the repository.
+
+Until upstream licensing is declared:
+- Use of this fork for personal / internal purposes follows the same
+  understanding as use of the upstream repository.
+- Public redistribution (e.g. publishing this fork to PyPI under its own
+  package name) is on hold pending upstream license clarification.
